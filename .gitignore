@@ -1,0 +1,30 @@
+# Publish only the technical deliverable. Keep coursework and personal evidence local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/run_experiment.py
+!/src/
+!/tests/
+!/data/
+!/outputs/
+!/docs/
+
+/docs/*
+!/docs/data_dictionary.csv
+!/docs/project_decisions.md
+!/docs/project_walkthrough.md
+!/docs/technical_findings.md
+!/docs/ai_usage.md
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+
+# The unchanged CSV and provenance are sufficient; omit the redundant download archive.
+/data/source/*.zip

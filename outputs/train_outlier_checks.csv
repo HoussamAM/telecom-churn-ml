@@ -1,0 +1,8 @@
+feature,lower_fence,upper_fence,flagged_count,action
+call_failure,-14.0,26.0,61,retained; an IQR flag alone is not a data error
+subscription_length,18.0,50.0,216,retained; an IQR flag alone is not a data error
+seconds_of_use,-6291.25,14142.75,152,retained; an IQR flag alone is not a data error
+frequency_of_use,-75.0,197.0,103,retained; an IQR flag alone is not a data error
+frequency_of_sms,-117.0,211.0,285,retained; an IQR flag alone is not a data error
+distinct_called_numbers,-24.875,68.125,70,retained; an IQR flag alone is not a data error
+age,17.5,37.5,563,retained; an IQR flag alone is not a data error

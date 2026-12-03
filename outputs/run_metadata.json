@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "data_sha256": "90d5fb6bd1630cd4de4b4d28fcf8b4cb92a8f6ab7484605b0799d47386f7dbe1",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7",
+    "joblib": "1.5.2"
+  },
+  "selected_model_by_cv": "forest",
+  "selected_parameters": {
+    "logistic": {
+      "model__C": 10.0,
+      "model__class_weight": null
+    },
+    "forest": {
+      "model__class_weight": null,
+      "model__max_depth": 16,
+      "model__min_samples_leaf": 1
+    }
+  },
+  "core_features": [
+    "call_failure",
+    "complains",
+    "subscription_length",
+    "charge_amount",
+    "seconds_of_use",
+    "frequency_of_use",
+    "frequency_of_sms",
+    "distinct_called_numbers",
+    "tariff_plan",
+    "age"
+  ],
+  "classification_threshold": 0.5,
+  "selection_metric": "average_precision",
+  "outer_fold": 0,
+  "outer_n_splits": 5,
+  "inner_n_splits": 5,
+  "bootstrap_replicates": 500,
+  "cv_warning": "Tuning CV scores are selection estimates, not unbiased nested-CV estimates. Final test scores are held-out.",
+  "timing_assumption": "UCI states predictors aggregate months 1\u20139 and churn is measured at month 12; no timestamps allow independent verification.",
+  "limitations": [
+    "Profile groups are not customer identifiers.",
+    "No temporal or external validation.",
+    "Bootstrap conditions on fitted models and does not include training variability.",
+    "Permutation importance is associational and affected by correlated predictors.",
+    "Retrospective benchmark; no causal retention effect or business profit measured."
+  ]
+}

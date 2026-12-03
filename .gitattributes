@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+# Preserve downloaded data bytes so checksum verification is portable across platforms.
+*.csv -text
+*.png binary
+*.joblib binary

@@ -1,0 +1,15 @@
+raw_name,normalised_name,type,meaning,primary_role
+Call  Failure,call_failure,numerical integer,Failed calls,predictor
+Complains,complains,categorical binary,0 no complaint; 1 complaint,predictor
+Subscription  Length,subscription_length,numerical integer,Subscription duration in months,predictor
+Charge  Amount,charge_amount,categorical ordinal,Charge band; documented 0 to 9 but 10 also observed,predictor one-hot encoded
+Seconds of Use,seconds_of_use,numerical integer,Call duration in seconds,predictor
+Frequency of use,frequency_of_use,numerical integer,Number of calls,predictor
+Frequency of SMS,frequency_of_sms,numerical integer,Number of text messages,predictor
+Distinct Called Numbers,distinct_called_numbers,numerical integer,Distinct called numbers,predictor
+Age Group,age_group,categorical ordinal,Age band from younger 1 to older 5,sensitivity only
+Tariff Plan,tariff_plan,categorical binary,1 pay as you go; 2 contractual,predictor one-hot encoded
+Status,status,categorical binary,1 active; 2 non-active,sensitivity only
+Age,age,numerical integer,Age; units not explicitly documented on the inspected source page,predictor
+Customer Value,customer_value,numerical continuous,Calculated value; formula and units unspecified,sensitivity only
+Churn,churn,categorical binary,1 churn; 0 non-churn,target

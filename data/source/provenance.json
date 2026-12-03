@@ -1,0 +1,14 @@
+{
+  "dataset": "Iranian Churn",
+  "source_page": "https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset",
+  "download_url": "https://archive.ics.uci.edu/static/public/563/iranian+churn+dataset.zip",
+  "doi": "10.24432/C5JW3Z",
+  "citation": "Iranian Churn (2020) [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5JW3Z.",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "retrieved_date": "2026-11-28",
+  "raw_file": "data/raw/Customer Churn.csv",
+  "raw_file_sha256": "90d5fb6bd1630cd4de4b4d28fcf8b4cb92a8f6ab7484605b0799d47386f7dbe1",
+  "raw_file_modified": false,
+  "analysis_modifications": "Normalise column names in memory; group repeated core profiles; select and encode features. See project decisions and source code."
+}
