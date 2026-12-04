@@ -1,6 +1,5 @@
 # Technical findings from the first completed experiment
 
-These findings come from the saved experiment outputs, not assumed or example results.
 The primary experiment is complete. Report composition, personal reflection, certification
 evidence, and repository publication remain separate work.
 
@@ -68,7 +67,7 @@ Neither result establishes the economic value of a retention campaign.
 The selected logistic model uses C=10 without class weighting. The selected forest uses
 200 trees, depth limit 16, minimum leaf size 1, and no class weighting. Tuning gains are
 small: baseline-to-tuned CV AP changes from 0.7402 to 0.7423 for logistic regression and
-from 0.8971 to 0.8991 for the forest. Do not portray the search as a large improvement.
+from 0.8971 to 0.8991 for the forest.
 
 Forest training F1 is 0.9585 versus test F1 0.8617, showing a generalisation gap. Its test
 AP also exceeds its CV mean; a favourable holdout sample is possible. Five hundred
@@ -107,9 +106,4 @@ logistic regression provides a useful simpler comparator. Before operational use
 customer IDs, timestamped records, field definitions, and current data; evaluate a future
 period; investigate subgroup performance and calibration; and define the cost of missed
 churners versus unnecessary contact. Choose any business threshold using new development
-data and assess intervention effectiveness separately. Preserve this completed holdout
-as an evaluation record rather than repeatedly tuning against it.
-
-For the coursework, the next step is to review and understand the code and connect these
-findings into the report narrative. The technical evidence does not substitute for the
-student's own learning reflection, certifications, or accurate AI disclosure.
+data and assess intervention effectiveness separately.
