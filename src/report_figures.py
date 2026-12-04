@@ -1,8 +1,3 @@
-"""Create report figures from saved experiment outputs, without fitting models.
-
-Written for this project with OpenAI Codex assistance. Run from the project root:
-    python -m src.report_figures
-"""
 from pathlib import Path
 
 import matplotlib
