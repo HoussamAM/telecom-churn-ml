@@ -1,4 +1,4 @@
-"""Reproducible CMP6202 churn experiment, written for this project with AI assistance.
+"""Reproducible CMP6202 churn experiment.
 
 API references (not copied tutorials):
 https://scikit-learn.org/stable/common_pitfalls.html
