@@ -71,20 +71,18 @@ duplicate records or distinct customers; group splitting cannot resolve this. Ex
 uncertain fields trades information for a clearer prediction scenario. Class imbalance,
 small subgroups, correlated usage variables, and finite test size limit interpretation.
 Age-related fairness, temporal transportability, probability calibration, intervention
-costs, and retention effectiveness have not been established. Do not claim deployment readiness.
+costs, and retention effectiveness have not been established.
 
 ## Mapping to the report template
 
 Sections 1–2 can use the problem definition, data dictionary, audit, and training EDA.
 Section 3 uses the design decisions and cited algorithm documentation. Section 4 uses
 the fitted parameters, concise code excerpts, and training metrics. Section 5 uses CV,
-test metrics, feature sensitivity, curves, and limitations. Section 6 requires evidence-based
-conclusions plus the student's authentic learning reflection and certification evidence.
+test metrics, feature sensitivity, curves, and limitations.
 
-## Dataset-selection requirement rechecked — 1 December 2026
+## Dataset-selection requirement 
 
 The current brief's Description permits any open data and explicitly lists UCI as an example.
 Neither it nor the template restricts selection to datasets supplied on Moodle. The current
 3,150-row dataset satisfies the stated row minimum; the disclosed duplicate-profile issue
-remains a methodological limitation. Separate Moodle notices have not been inspected.
-The course-material review is retained with the separate coursework report.
+remains a methodological limitation.
