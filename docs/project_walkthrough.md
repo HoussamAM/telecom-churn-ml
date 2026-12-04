@@ -1,8 +1,7 @@
 # Understanding the churn project
 
 This guide explains the existing experiment and connects each decision to its code and
-evidence. It is a study guide, not a finished assessment report or a claim that the student
-has already reviewed the work. No new model experiment was needed to produce it.
+evidence.
 
 ## 1. The question we are answering
 
@@ -221,23 +220,4 @@ function first, then follow the function calls in order:
 8. The remainder of `run`: saves versions, settings, and limitations.
 
 The five existing tests cover feature exclusions, split and fold separation, target-independent
-grouping, training-only scaling, and the majority-only prediction case. They do not establish
-external validity, causal effects, absence of every possible bug, or a guaranteed grade.
-
-## 12. Preparing to explain the work yourself
-
-Use these as self-checks, not claims that you have already completed a review:
-
-- Explain the difference between a feature, a target, a prediction, and an actual outcome.
-- Show why the dummy model can be accurate overall yet useless for detecting churn.
-- Explain why matching predictor profiles must not appear on both sides of a split.
-- Distinguish validation used to choose settings from testing used for final evaluation.
-- Locate the preprocessing pipeline and explain why its position inside CV matters.
-- Recalculate precision and recall directly from the forest confusion matrix.
-- Explain why excluding status is a conservative choice, not proof of leakage.
-- Identify one limitation that remains despite the good test scores.
-- Describe a decision you personally reviewed, what you checked, and what you learned.
-
-When preparing the report, link each claim to the relevant saved result and code function.
-Use your actual review experience for the reflection. Do not turn this guide into invented
-first-person experiences, certifications, or claims of independent work.
+grouping, training-only scaling, and the majority-only prediction case.
